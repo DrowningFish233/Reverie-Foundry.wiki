@@ -4,7 +4,7 @@
 
 本整合包主要以 **寂静装备** 为核心 **主冒险** 整合包
 
-融入了 **泰拉瑞亚** ，**边狱巴士**的部分元素，汲取[暗影觉醒](https://www.curseforge.com/minecraft/modpacks/shadow-awakening)的优点，致力于在技术力提升之后做出更佳的整合包!
+融入了 **泰拉瑞亚** ，**边狱巴士**的部分元素(当然不止这么点awa)，汲取[暗影觉醒](https://www.curseforge.com/minecraft/modpacks/shadow-awakening)的优点，致力于在技术力提升之后做出更佳的整合包!
  
 ## - 当前目标
 
