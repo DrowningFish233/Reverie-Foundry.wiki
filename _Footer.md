@@ -1,1 +1,1 @@
-✨[Back to Wiki](https://github.com/DrowningFish233/Journey-of-Forging-Dreams/wiki)
+✨[Back to Home](https://github.com/DrowningFish233/Journey-of-Forging-Dreams)
