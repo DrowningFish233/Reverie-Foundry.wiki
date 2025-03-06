@@ -28,6 +28,6 @@ server_scripts:
 
 **other** 杂七杂八的不知道塞哪的玩意
 
-**item** 物品注册
+**registry** 物品注册
 
 **spell** 关于iron法术的小玩意
