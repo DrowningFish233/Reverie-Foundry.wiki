@@ -1,1 +1,1 @@
-✨[Back to Home](https://github.com/DrowningFish233/Journey-of-Forging-Dreams)
+[✨ Back to Top](#top)
